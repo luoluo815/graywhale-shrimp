@@ -1,0 +1,11 @@
+{
+  "name": "graywhale-shrimp",
+  "version": "1.0.0",
+  "description": "灰鲸定制虾™ - 企业智能体定制服务",
+  "scripts": {
+    "deploy": "vercel --prod"
+  },
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  }
+}

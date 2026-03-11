@@ -1,0 +1,1 @@
+{"error":{"message":"预扣费额度失败, 用户剩余额度: ＄0.374698, 需要预扣费额度: ＄0.500000 (request id: 20260311160159469694898CEVnzKiB)","type":"rix_api_error","param":"","code":"insufficient_user_quota"}}
